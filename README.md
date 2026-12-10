@@ -1,4 +1,4 @@
-# pamii-yuji-oda
+# pamii-gustavo-lopez
 Exercícios e aulas de Programação Mobile II
 
 ## Telas do Pinterest
